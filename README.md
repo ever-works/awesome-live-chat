@@ -6,7 +6,7 @@ A curated directory of live-chat widgets and customer-messaging platforms (Inter
 
 - [Co-Browsing (1)](#co-browsing)
 - [Customer Messaging Platforms (5)](#customer-messaging-platforms)
-- [Live Chat Widgets (9)](#live-chat-widgets)
+- [Live Chat Widgets (10)](#live-chat-widgets)
 - [Open-Source & Self-Hosted (4)](#open-source--self-hosted)
 - [Social & WhatsApp Inbox (4)](#social--whatsapp-inbox)
 - [Website Chatbots (1)](#website-chatbots)
@@ -35,6 +35,7 @@ A curated directory of live-chat widgets and customer-messaging platforms (Inter
 - [tawk.to](https://www.tawk.to/) - tawk.to is a completely free live chat application for websites, allowing agents to monitor and chat with visitors in real time. It includes ticketing, knowledge base, and agent monitoring without per-agent fees. Revenue comes from optional paid add-ons like video chat and removing branding. ([Read more](/details/tawk-to.md)) `Free` `Free Plan` `API` `Customer Support`
 - [Tidio](https://www.tidio.com/) - Tidio is a live chat and chatbot platform for small and medium businesses, combining website chat with email and Messenger integration. It offers AI-powered bots and a visual chatbot builder. A free plan is available with paid upgrades. ([Read more](/details/tidio.md)) `Freemium` `AI-Powered` `Chatbot` `Free Plan`
 - [Userlike](https://www.userlike.com/) - Userlike is a live chat software for web and mobile messaging, supporting website chat and WhatsApp. It is geared toward German and European businesses with GDPR-compliant hosting. A free plan is available, with paid plans for teams. ([Read more](/details/userlike.md)) `Freemium` `Free Plan` `API` `WhatsApp`
+- [QuatroChat](https://quatrochat.com/) - QuatroChat is a live chat widget and shared team inbox for websites and online shops, with an AI chatbot that answers from the site content and product search from a Google Shopping feed. Live chat is free; AI replies include 100 free answers, then €19/month net for 1,000. Hosted in the EU, with GDPR and a DPA. ([Read more](/details/quatrochat.md)) `Freemium` `Free Plan` `Chatbot` `E-commerce`
 
 ## Open-Source & Self-Hosted
 
